@@ -1,1 +1,1 @@
-# React-Tic-Tac-Toe-Tutorial
+# React-Tic-Tac-Toe vs AI model 
